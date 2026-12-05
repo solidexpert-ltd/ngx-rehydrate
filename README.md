@@ -1,5 +1,11 @@
 # @solidexpert/ngx-rehydrate
 
+<!-- solidexpert-ecosystem-start -->
+[![npm version](https://img.shields.io/npm/v/%40solidexpert%2Fngx-rehydrate?color=cb3837&label=npm)](https://www.npmjs.com/package/@solidexpert/ngx-rehydrate) [![Docs](https://img.shields.io/badge/docs-docs.solid.expert-3f78e0)](https://docs.solid.expert/library/ngx-rehydrate) [![Maintained by Solidexpert](https://img.shields.io/badge/maintained%20by-solid.expert-1f2937)](https://solid.expert)
+
+> **Documentation:** [https://docs.solid.expert/library/ngx-rehydrate](https://docs.solid.expert/library/ngx-rehydrate) · **npm:** [`@solidexpert/ngx-rehydrate`](https://www.npmjs.com/package/@solidexpert/ngx-rehydrate) · **GitHub:** [solidexpert-ltd/ngx-rehydrate](https://github.com/solidexpert-ltd/ngx-rehydrate) · **Website:** [solid.expert](https://solid.expert)
+<!-- solidexpert-ecosystem-end -->
+
 NgRx state rehydration library for Angular Universal SSR applications.
 
 When an Angular app renders on the server, it initializes NgRx state with the latest data. Without rehydration, the browser would bootstrap with an empty store, replaying the same HTTP calls and briefly showing inconsistent UI. Rehydrating transfers the server state into the browser so the client starts fully populated—no duplicate API requests, no flicker, just a seamless transition.

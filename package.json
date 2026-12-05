@@ -1,8 +1,15 @@
 {
   "name": "@solidexpert/ngx-rehydrate",
   "version": "1.0.0",
-  "description": "NgRx state rehydration library for Angular Universal SSR",
-  "keywords": ["angular", "ngrx", "ssr", "rehydration", "universal", "server-side-rendering"],
+  "description": "NgRx 22 state rehydration library for Angular 22 SSR using TransferState to avoid duplicate client API requests.",
+  "keywords": [
+    "angular",
+    "ngrx",
+    "ssr",
+    "rehydration",
+    "universal",
+    "server-side-rendering"
+  ],
   "author": "SolidExpert",
   "license": "MIT",
   "scripts": {
@@ -11,12 +18,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/solidexpert-ltd/ngx-rehydrate.git"
+    "url": "git+https://github.com/solidexpert-ltd/ngx-rehydrate.git"
   },
   "bugs": {
     "url": "https://github.com/solidexpert-ltd/ngx-rehydrate/issues"
   },
-  "homepage": "solid.expert",
+  "homepage": "https://docs.solid.expert/library/ngx-rehydrate",
   "peerDependencies": {
     "@angular/common": "^22.0.0",
     "@angular/core": "^22.0.0",
@@ -39,4 +46,3 @@
     "typescript": "~6.0.3"
   }
 }
-
